@@ -777,3 +777,19 @@ header {
     margin-top: 25px;
     font-size: 12px;
 }
+.view-certificate {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 9px 18px;
+    background-color: #c98291;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.view-certificate:hover {
+    background-color: #a85f70;
+    transform: translateY(-2px);
+}
